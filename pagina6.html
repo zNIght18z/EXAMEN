@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descargas</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        .descargas-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .descarga-card {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .descarga-card h3 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+        }
+
+        .descarga-card p {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            font-size: 1.05em;
+        }
+
+        .btn-descarga {
+            display: inline-block;
+            padding: 18px 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            margin: 10px 5px;
+        }
+
+        .btn-descarga:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-descarga:active {
+            transform: translateY(-1px);
+        }
+
+        .info-descarga {
+            background: #e3f2fd;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #2196F3;
+            margin: 20px 0;
+            text-align: left;
+        }
+
+        .info-descarga h4 {
+            color: #1976D2;
+            margin-top: 0;
+        }
+
+        .info-descarga ul {
+            color: #555;
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+
+        .info-descarga li {
+            margin: 8px 0;
+        }
+
+        .stats-descarga {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .stat-item {
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .stat-item .numero {
+            font-size: 2em;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .stat-item .label {
+            color: #666;
+            margin-top: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .stats-descarga {
+                grid-template-columns: 1fr;
+            }
+
+            .descarga-card {
+                padding: 25px;
+            }
+
+            .btn-descarga {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📥 Centro de Descargas</h1>
+            <p>Descarga nuestro proyecto completo</p>
+        </header>
+
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="pagina2.html">Tablas de Multiplicar</a></li>
+                <li><a href="pagina3.html">Generador de Contenido</a></li>
+                <li><a href="pagina4.html">Formulario</a></li>
+                <li><a href="pagina5.html">Acerca de Nosotros</a></li>
+                <li><a href="pagina6.html" class="active">Descargas</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section>
+                <div class="descargas-container">
+                    <div class="descarga-card">
+                        <h3>📦 Descargar Proyecto Completo</h3>
+                        <p>Obtén todos los archivos del sitio web educativo en formato ZIP. Incluye HTML, CSS, JavaScript y toda la documentación.</p>
+                        
+                        <div class="stats-descarga">
+                            <div class="stat-item">
+                                <div class="numero">6</div>
+                                <div class="label">Páginas HTML</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="numero">1</div>
+                                <div class="label">CSS Completo</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="numero">1</div>
+                                <div class="label">Archivo JS</div>
+                            </div>
+                        </div>
+
+                        <a href="Flaviano Rios Roman.zip" download class="btn-descarga">
+                            ⬇️ Descargar ZIP Completo
+                        </a>
+
+                        <a href="Flaviano Rios Roman.zip" download class="btn-descarga" style="background: #4caf50;">
+                            📄 Descargar Solo HTML
+                        </a>
+                    </div>
+
+                    <div class="info-descarga">
+                        <h4>📋 ¿Qué contiene el ZIP?</h4>
+                        <ul>
+                            <li><strong>6 archivos HTML</strong>: Todas las páginas del sitio</li>
+                            <li><strong>estilos.css</strong>: Estilos completos y responsivos</li>
+                            <li><strong>script.js</strong>: Funciones JavaScript reutilizables</li>
+                            <li><strong>README.md</strong>: Documentación del proyecto</li>
+                            <li><strong>INSTRUCCIONES.md</strong>: Guía de uso</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-descarga" style="background: #fff3e0; border-left-color: #ff9800;">
+                        <h4>💡 Instrucciones de Instalación</h4>
+                        <ul>
+                            <li>Descarga el archivo ZIP</li>
+                            <li>Extrae el archivo en tu computadora</li>
+                            <li>Abre <code>index.html</code> en tu navegador</li>
+                            <li>¡Listo! El sitio funcionará completamente</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-descarga" style="background: #f3e5f5; border-left-color: #9c27b0;">
+                        <h4>🔧 Requisitos</h4>
+                        <ul>
+                            <li>Navegador web moderno (Chrome, Firefox, Safari, Edge)</li>
+                            <li>No requiere instalación de software adicional</li>
+                            <li>No necesita conexión a internet (excepto para Google Forms)</li>
+                            <li>Compatible con dispositivos móviles y tablets</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Sitio Web Educativo. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

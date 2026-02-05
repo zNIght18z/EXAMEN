@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acerca de Nosotros</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        .about-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 30px 0;
+            align-items: center;
+        }
+
+        .about-text {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-text h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .feature-card h3 {
+            margin-top: 0;
+            font-size: 1.2em;
+        }
+
+        .feature-card p {
+            margin: 0;
+            font-size: 0.95em;
+        }
+
+        .stats-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .stat-box {
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            border-top: 3px solid #667eea;
+        }
+
+        .stat-box .numero {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #667eea;
+            margin: 10px 0;
+        }
+
+        .stat-box .label {
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        .team {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            margin: 30px 0;
+        }
+
+        .team-members {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .team-member {
+            text-align: center;
+            padding: 20px;
+            background: #f5f5f5;
+            border-radius: 10px;
+        }
+
+        .team-member .avatar {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2em;
+            color: white;
+        }
+
+        .team-member h4 {
+            margin: 10px 0 5px;
+            color: #333;
+        }
+
+        .team-member .role {
+            color: #667eea;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 1024px) {
+            .about-container {
+                grid-template-columns: 1fr;
+            }
+
+            .team-members {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .stats-container {
+                grid-template-columns: 1fr;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ℹ️ Acerca de Nosotros</h1>
+            <p>Conoce nuestra misión y visión</p>
+        </header>
+
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="pagina2.html">Tablas de Multiplicar</a></li>
+                <li><a href="pagina3.html">Generador de Contenido</a></li>
+                <li><a href="pagina4.html">Formulario</a></li>
+                <li><a href="pagina5.html" class="active">Acerca de Nosotros</a></li>
+                <li><a href="pagina6.html">Descargas</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section>
+                <div class="about-container">
+                    <div class="about-text">
+                        <h2>Nuestra Misión</h2>
+                        <p>
+                            Somos un sitio web educativo dedicado a proporcionar herramientas interactivas y recursos de aprendizaje de alta calidad. 
+                            Nuestro objetivo es hacer que el aprendizaje sea accesible, divertido y efectivo para todos.
+                        </p>
+                        <p>
+                            Creemos que la tecnología y la educación pueden combinarse para crear experiencias de aprendizaje transformadoras. 
+                            Cada sección de nuestro sitio está diseñada para enseñar conceptos importantes de una manera práctica e interactiva.
+                        </p>
+                        <p>
+                            Ya sea que estés aprendiendo matemáticas, práctica de formularios o desarrollo web, aquí encontrarás las herramientas 
+                            que necesitas para tener éxito.
+                        </p>
+                    </div>
+
+                    <div>
+                        <div class="features">
+                            <div class="feature-card">
+                                <h3>📚 Educativo</h3>
+                                <p>Contenido diseñado para enseñar y aprender</p>
+                            </div>
+                            <div class="feature-card">
+                                <h3>🎯 Interactivo</h3>
+                                <p>Experiencias prácticas e inmediatas</p>
+                            </div>
+                            <div class="feature-card">
+                                <h3>💻 Tecnológico</h3>
+                                <p>Usando las últimas tecnologías web</p>
+                            </div>
+                            <div class="feature-card">
+                                <h3>🌍 Global</h3>
+                                <p>Accesible desde cualquier lugar</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-container">
+                    <div class="stat-box">
+                        <div class="numero">6</div>
+                        <div class="label">Secciones Principales</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="numero">20</div>
+                        <div class="label">Tablas de Multiplicar</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="numero">∞</div>
+                        <div class="label">Posibilidades de Aprendizaje</div>
+                    </div>
+                </div>
+
+                <div class="team">
+                    <h2>🤝 Nuestro Equipo</h2>
+                    <div class="team-members">
+                        <div class="team-member">
+                            <div class="avatar">👨‍💼</div>
+                            <h4>Flaviano Rios Roman</h4>
+                            <div class="role">Desarrollador Principal</div>
+                        </div>
+                        <div class="team-member">
+                            <div class="avatar">👩‍💻</div>
+                            <h4>Diseñadora Web</h4>
+                            <div class="role">Diseño y UX</div>
+                        </div>
+                        <div class="team-member">
+                            <div class="avatar">🎓</div>
+                            <h4>Contenido Educativo</h4>
+                            <div class="role">Especialista en Educación</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 30px; border-radius: 10px; text-align: center; margin-top: 30px;">
+                    <h2>Únete a Nosotros</h2>
+                    <p style="margin-bottom: 20px;">Si te interesa nuestro proyecto o deseas colaborar, no dudes en contactarnos.</p>
+                    <a href="pagina4.html" style="display: inline-block; background: white; color: #667eea; padding: 12px 30px; border-radius: 5px; text-decoration: none; font-weight: bold; transition: transform 0.2s;">
+                        Contacta con Nosotros
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Sitio Web Educativo. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

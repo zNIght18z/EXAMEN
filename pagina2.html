@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablas de Multiplicar</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        .tablas-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .tabla-container {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .tabla-container h3 {
+            color: white;
+            text-align: center;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .tabla-container p {
+            color: white;
+            margin: 8px 0;
+            font-size: 0.95em;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 8px;
+            border-radius: 5px;
+        }
+
+        @media (max-width: 1200px) {
+            .tablas-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .tablas-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .tablas-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Tablas de Multiplicar</h1>
+            <p>Del 1 al 20 en formato visual</p>
+        </header>
+
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="pagina2.html" class="active">Tablas de Multiplicar</a></li>
+                <li><a href="pagina3.html">Generador de Contenido</a></li>
+                <li><a href="pagina4.html">Formulario</a></li>
+                <li><a href="pagina5.html">Acerca de Nosotros</a></li>
+                <li><a href="pagina6.html">Descargas</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section>
+                <div id="tablasContainer" class="tablas-grid"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Sitio Web Educativo. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

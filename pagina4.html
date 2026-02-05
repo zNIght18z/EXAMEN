@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro</title>
+    <link rel="stylesheet" href="estilos.css">
+    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSe...../viewform?embedded=true" width="640" height="800" frameborder="0" marginheight="0" marginwidth="0">Cargando…</iframe>
+    <style>
+        .formulario-google-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 30px 0;
+            align-items: start;
+        }
+
+        .instrucciones {
+            background: #e3f2fd;
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 4px solid #2196F3;
+        }
+
+        .instrucciones h3 {
+            color: #1976D2;
+            margin-top: 0;
+        }
+
+        .instrucciones ol {
+            color: #333;
+            line-height: 1.8;
+        }
+
+        .instrucciones li {
+            margin-bottom: 12px;
+        }
+
+        .formulario-iframe {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            min-height: 500px;
+        }
+
+        .formulario-iframe iframe {
+            width: 100%;
+            height: 600px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .formulario-local {
+            background: #f5f5f5;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            margin-top: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 1em;
+            transition: border-color 0.3s;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #667eea;
+            background-color: #f9f9ff;
+        }
+
+        .btn-enviar {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn-enviar:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .respuesta-envio {
+            margin-top: 15px;
+            padding: 15px;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: bold;
+            display: none;
+        }
+
+        .respuesta-envio.success {
+            background-color: #4caf50;
+            color: white;
+            display: block;
+        }
+
+        .respuesta-envio.error {
+            background-color: #f44336;
+            color: white;
+            display: block;
+        }
+
+        @media (max-width: 1024px) {
+            .formulario-google-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📋 Formulario de Registro</h1>
+            <p>Únete a nuestra comunidad registrándote aquí</p>
+        </header>
+
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="pagina2.html">Tablas de Multiplicar</a></li>
+                <li><a href="pagina3.html">Generador de Contenido</a></li>
+                <li><a href="pagina4.html" class="active">Formulario</a></li>
+                <li><a href="pagina5.html">Acerca de Nosotros</a></li>
+                <li><a href="pagina6.html">Descargas</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section>
+                <div class="formulario-google-container">
+                    <div class="instrucciones">
+                        <h3>📝 Cómo Usar Este Formulario</h3>
+                        <ol>
+                            <li>Completa el formulario local de la derecha o utiliza el formulario Google integrado más abajo</li>
+                            <li>Ingresa tu nombre, correo electrónico y mensaje</li>
+                            <li>Si deseas usar Google Forms, presiona el botón para abrir el formulario externo</li>
+                            <li>Los datos serán procesados y registrados en nuestro sistema</li>
+                            <li>Recibirás una confirmación de tu registro</li>
+                        </ol>
+                        <p style="margin-top: 20px; padding: 15px; background: white; border-radius: 5px; color: #1976D2;">
+                            <strong>💡 Nota:</strong> Para integrar un formulario Google en esta página, debes crear un formulario en Google Forms, obtener su ID y reemplazar el iframe que aparece más abajo.
+                        </p>
+                    </div>
+
+                    <div>
+                        <div class="formulario-local">
+                            <h3>Formulario de Registro Local</h3>
+                            <form id="formLocal">
+                                <div class="form-group">
+                                    <label for="nombre">👤 Nombre Completo</label>
+                                    <input type="text" id="nombre" name="nombre" required placeholder="Ingresa tu nombre completo">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="correo">📧 Correo Electrónico</label>
+                                    <input type="email" id="correo" name="correo" required placeholder="tu@correo.com">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="telefono">☎️ Teléfono</label>
+                                    <input type="tel" id="telefono" name="telefono" placeholder="(opcional)">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="mensaje">💬 Mensaje o Comentarios</label>
+                                    <textarea id="mensaje" name="mensaje" required placeholder="Cuéntanos algo sobre ti..."></textarea>
+                                </div>
+
+                                <button type="submit" class="btn-enviar">Enviar Registro</button>
+                                <div id="respuesta" class="respuesta-envio"></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formulario-local" style="margin-top: 30px;">
+                    <h3>🔗 Formulario Google Integrado</h3>
+                    <p style="color: #666; margin-bottom: 15px;">
+                        A continuación se muestra un ejemplo de formulario Google integrado. Para configurar tu propio formulario:
+                    </p>
+                    <ol style="color: #666;">
+                        <li>Crea un formulario en <strong>forms.google.com</strong></li>
+                        <li>Click en "Más" → "Obtener código previo"</li>
+                        <li>Copia el código HTML proporcionado</li>
+                        <li>Reemplaza el iframe de abajo con tu código</li>
+                    </ol>
+                    
+                    <!-- Ejemplo de un formulario Google integrado -->
+                    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSe...../viewform?embedded=true" 
+                            width="100%" 
+                            height="600" 
+                            frameborder="0" 
+                            marginheight="0" 
+                            marginwidth="0">Cargando…</iframe>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Sitio Web Educativo. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
